@@ -1,0 +1,62 @@
+[
+  {
+    "label": "基准",
+    "cfg": {},
+    "seed": 7,
+    "start": 4000,
+    "end": 5000,
+    "population": 526,
+    "low": 255,
+    "peakHeat": 0.5076735834679854,
+    "heat": 0.47496593579203433,
+    "towns": 17,
+    "abandoned": 10
+  },
+  {
+    "label": "高采掘与停修复",
+    "cfg": {
+      "harvest": 2.5,
+      "restore": 0
+    },
+    "seed": 7,
+    "start": 4000,
+    "end": 5000,
+    "population": 740,
+    "low": 195,
+    "peakHeat": 0.4981064454882717,
+    "heat": 0.4646474795378271,
+    "towns": 13,
+    "abandoned": 14
+  },
+  {
+    "label": "节制采掘与强化修复",
+    "cfg": {
+      "harvest": 0.5,
+      "restore": 2
+    },
+    "seed": 7,
+    "start": 4000,
+    "end": 5000,
+    "population": 890,
+    "low": 582,
+    "peakHeat": 0.4403359826818646,
+    "heat": 0.2861795944972162,
+    "towns": 23,
+    "abandoned": 6
+  },
+  {
+    "label": "增温耦合关闭",
+    "cfg": {
+      "emissions": 0
+    },
+    "seed": 7,
+    "start": 4000,
+    "end": 5000,
+    "population": 893,
+    "low": 591,
+    "peakHeat": 0.43164493762596867,
+    "heat": 0,
+    "towns": 24,
+    "abandoned": 6
+  }
+]
